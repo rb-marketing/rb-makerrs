@@ -72,6 +72,9 @@ const FAQ_SLUG_KEYS = {
   'improve-employer-branding': 'ImproveEmployerBrandingFAQ',
   'employer-branding-content': 'EmployerBrandingContentFAQ',
   'storytelling-for-modern-teams': 'EmployerBrandingStorytellingFAQ',
+  'ai-content-brand-differentiation': 'AIContentBrandDifferentiationFAQ',
+  'geo-vs-seo-b2b-visibility': 'GeoVsSeoFAQ',
+  'b2b-sales-cycle-always-on-marketing': 'B2BSalesCycleFAQ',
 }
 
 const ArticleSingle = ({

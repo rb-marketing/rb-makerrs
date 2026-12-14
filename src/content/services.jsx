@@ -3563,3 +3563,114 @@ export const  EmployerBrandingStorytellingFAQ  = [
     )
   }
 ]
+
+export const AIContentBrandDifferentiationFAQ = [
+  {
+    key: 1,
+    title: 'Is SEO dead because of AI Overviews?',
+    content:
+      "No. Traditional SEO signals — clean structure, keyword relevance, backlinks, and freshness — still feed the pool of sources that AI models pull citations from. SEO is no longer the finish line, but it remains a prerequisite for GEO.",
+  },
+  {
+    key: 2,
+    title: 'What is Share of Model (SoM)?',
+    content:
+      "Share of Model, a concept introduced by Jack Smyth at Jellyfish, measures how often a brand is mentioned or cited in AI-generated answers as a proportion of all mentions in that category — the AI-era equivalent of share of voice. Marketing teams typically test a fixed set of category queries across ChatGPT, Gemini, and Perplexity on a recurring basis and track which brands appear, and in what order.",
+  },
+  {
+    key: 3,
+    title: 'Should B2B brands stop publishing blog content?',
+    content:
+      "No. Long-form written content remains highly citable because AI systems can parse its structure easily. The shift is in how it's produced — anchored in original data and named expertise rather than fully AI-synthesised summaries of existing material.",
+  },
+  {
+    key: 4,
+    title: 'How often should B2B content be refreshed for AI search visibility?',
+    content:
+      'Every three to six months is a reasonable cadence, since AI engines carry a strong recency bias and will favour fresher sources over outdated ones, even when the outdated source previously held the citation.',
+  },
+  {
+    key: 5,
+    title: 'How long does it take to start appearing in AI Overviews after changing strategy?',
+    content:
+      "There's no universally documented timeline, since citation tracking is still an emerging discipline. Most agencies recommend running consistent Share of Model tracking for at least one full quarter before drawing conclusions, since AI outputs vary between queries and over time.",
+  },
+]
+
+export const GeoVsSeoFAQ = [
+  {
+    key: 1,
+    title: 'What is Generative Engine Optimisation (GEO)?',
+    content:
+      "Generative Engine Optimisation (GEO) is the practice of structuring content to be cited by AI-powered search engines — including Google AI Overviews, ChatGPT, Perplexity, and Gemini — when generating answers to user queries. Unlike traditional SEO, which optimises for a ranked position in a list of search results, GEO optimises for inclusion inside the AI's answer. The discipline was formalised in a 2024 academic paper by researchers from Princeton, Georgia Tech, the Allen Institute for AI, and IIT Delhi, which identified original statistics (+41% citation lift), expert quotations (+28%), and credible citations (+30%) as the highest-impact GEO tactics.",
+  },
+  {
+    key: 2,
+    title: 'What is the difference between GEO and SEO for B2B brands?',
+    content:
+      'GEO and SEO share the goal of making content discoverable, but operate on different principles. SEO optimises for ranked positions in search results using keyword relevance, backlink authority, and technical signals. GEO optimises for epistemic authority — being the source AI engines trust to be correct, specific, and well-evidenced. SEO success is measured by ranking positions and click-through rates. GEO success is measured by Citation Rate (how often the brand is cited in AI answers) and Share of Model (percentage of AI recommendations in the category that name the brand). Content that performs well in SEO will not automatically perform well in GEO — the structural requirements are different, and keyword-stuffing, the default SEO tactic, actively reduces GEO citation probability.',
+  },
+  {
+    key: 3,
+    title: 'What is the Q-Block content architecture for GEO?',
+    content:
+      'The Q-Block format structures blog content so AI engines can easily extract citable answers. Each section opens with a subheading phrased as a specific buyer question (H2 or H3), followed immediately by a bolded, direct 50–70 word answer that completely addresses the question. Supporting body text with statistics, expert quotations, and specific examples follows. This format mirrors how AI engines retrieve content — from the opening of each section, not from narrative conclusions. FAQ sections at the end of a blog post are Q-Blocks in their purest form, and are one of the most effective GEO tactics available.',
+  },
+  {
+    key: 4,
+    title: 'Why is original data important for GEO citation?',
+    content:
+      'The Princeton/Georgia Tech foundational GEO research found that adding original statistics improves AI citation probability by up to 41%. This is because AI engines prefer to cite primary sources — content that is the original source of a statistic or data point — over content that aggregates or repeats statistics widely available elsewhere. For enterprise B2B brands, publishing proprietary survey data, benchmark studies, or original case study metrics is one of the most defensible GEO investments available. Content that can be cited as the primary source of a meaningful data point will earn compounding citation authority over time.',
+  },
+  {
+    key: 5,
+    title: 'How do you measure GEO performance for B2B brands?',
+    content:
+      'The primary GEO metrics are Citation Rate (how frequently the brand is cited in AI-generated answers across target queries), Share of Model (percentage of AI recommendations in the category that name the brand), and AI referral traffic quality in GA4 (AI-referred visitors convert at 14.2% versus 2.8% for traditional organic, making it the highest-intent traffic source available). The most reliable measurement method is manual: test your top 20 category queries monthly in ChatGPT, Perplexity, and Gemini, document whether your brand is cited and how it is described, and track changes over time. Tools from platforms such as Semrush and BrightEdge are adding AI visibility tracking features that can supplement this manual approach.',
+  },
+  {
+    key: 6,
+    title: 'How long does it take to build GEO citation authority?',
+    content:
+      "GEO authority builds over time as AI engines encounter your content consistently across a topic cluster. The most important factor is volume at quality: brands publishing 10 to 20 well-structured articles per month across a focused topic cluster build citation authority significantly faster than brands publishing two articles per month on disconnected topics, according to Enrich Labs' 2026 GEO analysis. For enterprise brands starting from a strong traditional SEO base, meaningful GEO citation improvements are typically observable within three to six months of implementing Q-Block architecture, original data, and topic cluster discipline.",
+  },
+]
+
+export const B2BSalesCycleFAQ = [
+  {
+    key: 1,
+    title: 'How long is the average B2B enterprise sales cycle?',
+    content:
+      'The average B2B sales cycle is approximately 10 months as of 2025, according to the 6sense 2025 B2B Buyer Experience Report, down slightly from 11 months in 2024 as AI-driven buyer research has compressed the selection phase. For enterprise deals exceeding $100K in annual contract value, cycles regularly run 9 to 18 months. In regulated industries such as healthcare and financial services, enterprise cycles can extend beyond 24 months. Sales cycles have lengthened 22% since 2022 (Digital Bloom, 2025), driven by larger buying committees — now averaging 6 to 10 stakeholders per deal (Gartner) — tighter budget scrutiny, and longer procurement processes.',
+  },
+  {
+    key: 2,
+    title: 'Why does campaign-based marketing fail for B2B enterprise sales?',
+    content:
+      "Campaign-based marketing fails for B2B enterprise sales because it concentrates marketing presence in a short window — typically 4 to 8 weeks — while the buyer's research and evaluation journey takes 10 months or more. A campaign that runs in January and goes dark in February has been present during one of forty or more weeks of a buyer's research process. The buyer who begins research in March, or whose committee enters formal evaluation in August, never encounters the brand at all. According to Forrester's 2025 B2B Buying Study, buyers complete 70–80% of their purchase journey before first vendor contact — meaning the majority of the influential research period occurs in channels and timeframes that campaign thinking cannot reach.",
+  },
+  {
+    key: 3,
+    title: 'What is always-on marketing and why does it work better for B2B?',
+    content:
+      "Always-on marketing is a continuous, sustained approach to content and thought leadership that maintains brand presence across every stage of the buyer's research journey, rather than concentrating effort in campaign bursts. It works better for B2B enterprise marketing because buyer research cycles average 10 months — significantly longer than any campaign window. According to TopRank Marketing's 2025 B2B Influencer Marketing Report, 99% of B2B marketers using an always-on approach rate their programmes as effective. The compounding effect of sustained publishing — podcast archives, blog post citation authority, accumulated LinkedIn presence — means that always-on content reaches buyers at every stage of a long research cycle, while campaign content reaches buyers only during the campaign window.",
+  },
+  {
+    key: 4,
+    title: 'How to measure thought leadership ROI in B2B marketing?',
+    content:
+      "Measuring thought leadership ROI across a 10-month B2B sales cycle requires moving beyond standard campaign metrics — impressions, clicks, and open rates — toward influence metrics that capture the pre-contact period where purchase decisions are actually shaped. The most reliable measurement approaches are: self-reported attribution on high-intent forms (\"How did you first hear about us?\") to capture Dark Funnel influence; brand search volume trends as a proxy for ambient awareness building; Citation Rate and Share of Model tracking in AI engines (monthly manual testing across ChatGPT, Perplexity, and Gemini); win/loss interview data; and pipeline influence tracking that connects podcast or content touchpoints to opportunity creation, even when those touchpoints predated CRM entry. According to CMI's 2025 research, 56% of B2B marketers currently struggle to connect content efforts to ROI — primarily because standard attribution tools cannot capture the pre-contact influence period.",
+  },
+  {
+    key: 5,
+    title: 'What is the Makerrs SMART model for B2B thought leadership?',
+    content:
+      'The Makerrs SMART model is a framework for building B2B thought leadership that sustains presence and builds citation authority across the full duration of an enterprise sales cycle. SMART stands for: Specific — content anchored in a precise, ownable point of view that earns attention and AI citation; Measurable — tracked against influence metrics (Citation Rate, Share of Model, brand search volume) rather than campaign KPIs; Achievable — sustained at consistent quality and volume through the right global production infrastructure; Relevant — built around the questions buyers actually ask during research, not the messages the brand wants to deliver; and Time-bound — committed across the full 10-month sales cycle, not a quarterly campaign window. The model is executed through three phases: START (building the editorial foundation), SPREAD (multi-surface distribution), and SUSTAIN (maintaining presence for the full cycle duration).',
+  },
+  {
+    key: 6,
+    title: 'How do buying committees affect B2B sales cycle length?',
+    content:
+      "Buying committees are one of the primary structural drivers of longer B2B sales cycles. The average B2B purchase now involves 6 to 10 decision-makers (Gartner), with enterprise deals reaching 17 or more cross-functional stakeholders (Hyperbound, 2025). Each additional stakeholder adds coordination time, increases the number of perspectives that must be addressed, and creates more opportunities for the process to stall. According to 6sense's 2025 research, 89% of B2B buyers report that a purchase deal stalled in the past year. For marketing programmes, the implication is that thought leadership must build familiarity and trust not just with a single champion but with a buying committee — which requires sustained presence across the full evaluation period rather than a single campaign that may only reach one stakeholder at one point in time.",
+  },
+]
